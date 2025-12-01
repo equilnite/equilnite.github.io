@@ -1,2 +1,3 @@
-<h1> echa.ng </h1>   
-This site is still under heavy construction.
+<h1> Master's portfolio </h1>   
+
+This site is made for my M.A. Education emphasis in Teacher Leadership program as a comprehensive exam.
